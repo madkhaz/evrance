@@ -1,0 +1,596 @@
+make_slug,make_name,model_slug,model_name,year,battery_capacity_net_kwh
+audi,Audi,a6_e_tron,A6 e-tron,2024,94.9
+audi,Audi,a6_e_tron,A6 e-tron,2025,94.9
+audi,Audi,e_tron_gt,e-tron GT,2023,85.0
+audi,Audi,e_tron_gt,e-tron GT,2024,85.0
+audi,Audi,e_tron_gt,e-tron GT,2025,85.0
+audi,Audi,q4_e_tron,Q4 e-tron,2023,64.7
+audi,Audi,q4_e_tron,Q4 e-tron,2024,64.7
+audi,Audi,q4_e_tron,Q4 e-tron,2025,64.7
+audi,Audi,q6_e_tron,Q6 e-tron,2024,94.9
+audi,Audi,q6_e_tron,Q6 e-tron,2025,94.9
+audi,Audi,q8_e_tron,Q8 e-tron,2023,96.3
+audi,Audi,q8_e_tron,Q8 e-tron,2024,96.3
+audi,Audi,q8_e_tron,Q8 e-tron,2025,96.3
+automobili_pininfarina,Automobili Pininfarina,battista,Battista,2023,120.0
+automobili_pininfarina,Automobili Pininfarina,battista,Battista,2024,120.0
+automobili_pininfarina,Automobili Pininfarina,battista,Battista,2025,120.0
+bmw,BMW,i4,i4,2023,77.5
+bmw,BMW,i4,i4,2024,78.5
+bmw,BMW,i4,i4,2025,78.5
+bmw,BMW,i5,i5,2024,81.2
+bmw,BMW,i5,i5,2025,81.2
+bmw,BMW,i7,i7,2023,101.7
+bmw,BMW,i7,i7,2024,101.7
+bmw,BMW,i7,i7,2025,101.7
+bmw,BMW,ix,iX,2023,96.6
+bmw,BMW,ix,iX,2024,96.6
+bmw,BMW,ix,iX,2025,105.2
+bmw,BMW,ix1,iX1,2023,64.7
+bmw,BMW,ix1,iX1,2024,64.7
+bmw,BMW,ix1,iX1,2025,64.7
+bmw,BMW,ix2,iX2,2024,64.7
+bmw,BMW,ix2,iX2,2025,64.7
+bmw,BMW,ix3,iX3,2023,74.0
+bmw,BMW,ix3,iX3,2024,74.0
+byd,BYD,dolphin,Dolphin,2023,52.0
+byd,BYD,dolphin,Dolphin,2024,49.3
+byd,BYD,dolphin,Dolphin,2025,49.3
+byd,BYD,dolphin_mini,Dolphin Mini,2023,33.8
+byd,BYD,dolphin_mini,Dolphin Mini,2024,35.2
+byd,BYD,dolphin_mini,Dolphin Mini,2025,35.2
+byd,BYD,han,Han,2023,85.4
+byd,BYD,han,Han,2024,85.4
+byd,BYD,han,Han,2025,85.4
+byd,BYD,king,King,2024,71.0
+byd,BYD,king,King,2025,22.5
+byd,BYD,seal,Seal,2023,75.4
+byd,BYD,seal,Seal,2024,75.4
+byd,BYD,seal,Seal,2025,75.5
+byd,BYD,song_plus,Song Plus,2023,71.8
+byd,BYD,song_plus,Song Plus,2024,71.8
+byd,BYD,song_plus,Song Plus,2025,71.8
+byd,BYD,tang,Tang,2023,108.8
+byd,BYD,tang,Tang,2024,108.8
+byd,BYD,tang,Tang,2025,108.8
+byd,BYD,yuan_plus,Yuan Plus,2023,54.5
+byd,BYD,yuan_plus,Yuan Plus,2024,54.5
+byd,BYD,yuan_plus,Yuan Plus,2025,55.2
+byd,BYD,yuan_up,Yuan Up,2024,45.1
+byd,BYD,yuan_up,Yuan Up,2025,45.1
+cadillac,Cadillac,celestiq,Celestiq,2024,105.0
+cadillac,Cadillac,celestiq,Celestiq,2025,105.0
+cadillac,Cadillac,escalade_iq,Escalade IQ,2025,192.0
+cadillac,Cadillac,lyriq,Lyriq,2023,95.0
+cadillac,Cadillac,lyriq,Lyriq,2024,95.0
+cadillac,Cadillac,lyriq,Lyriq,2025,95.0
+cadillac,Cadillac,optiq,Optiq,2025,80.0
+cadillac,Cadillac,vistiq,Vistiq,2025,97.0
+changan,Changan,deepal_l07,Deepal L07,2025,56.0
+changan,Changan,deepal_s7,Deepal S7,2023,64.0
+changan,Changan,deepal_s7,Deepal S7,2024,64.0
+changan,Changan,deepal_s7,Deepal S7,2025,64.0
+changan,Changan,deepal_sl03,Deepal SL03,2023,56.0
+changan,Changan,deepal_sl03,Deepal SL03,2024,56.0
+changan,Changan,deepal_sl03,Deepal SL03,2025,56.0
+changan,Changan,lumin,Lumin,2023,12.0
+changan,Changan,lumin,Lumin,2024,12.0
+changan,Changan,lumin,Lumin,2025,12.0
+changan,Changan,nevo_a06,Nevo A06,2025,56.0
+changan,Changan,nevo_a07,Nevo A07,2023,67.0
+changan,Changan,nevo_a07,Nevo A07,2024,67.0
+changan,Changan,nevo_a07,Nevo A07,2025,67.0
+changan,Changan,nevo_q05,Nevo Q05,2025,58.0
+chery,Chery,eq7,eQ7,2023,64.0
+chery,Chery,eq7,eQ7,2024,64.0
+chery,Chery,eq7,eQ7,2025,64.0
+chery,Chery,exeed_sterra_es,Exeed Sterra ES,2025,40.0
+chery,Chery,fulwin_a9l,Fulwin A9L,2025,33.0
+chery,Chery,fulwin_t11,Fulwin T11,2025,36.0
+chery,Chery,icar,iCar,2023,30.7
+chery,Chery,icar,iCar,2024,30.7
+chery,Chery,jaecoo_j7,Jaecoo J7,2025,19.0
+chery,Chery,omoda_7,Omoda 7,2024,19.0
+chery,Chery,omoda_7,Omoda 7,2025,19.0
+chery,Chery,omoda_e5,Omoda E5,2024,58.0
+chery,Chery,omoda_e5,Omoda E5,2025,58.0
+chery,Chery,qq_domi,QQ Domi,2025,33.9
+chery,Chery,tansuo_06,Tansuo 06,2023,18.0
+chery,Chery,tansuo_06,Tansuo 06,2024,18.0
+chery,Chery,tansuo_06,Tansuo 06,2025,18.0
+chery,Chery,tiggo_7_pro_phev,Tiggo 7 Pro PHEV,2025,19.0
+chery,Chery,tiggo_8_pro_phev,Tiggo 8 Pro PHEV,2024,19.0
+chery,Chery,tiggo_8_pro_phev,Tiggo 8 Pro PHEV,2025,19.0
+chevrolet,Chevrolet,blazer_ev,Blazer EV,2023,97.0
+chevrolet,Chevrolet,blazer_ev,Blazer EV,2024,97.0
+chevrolet,Chevrolet,blazer_ev,Blazer EV,2025,97.0
+chevrolet,Chevrolet,bolt_euv,Bolt EUV,2023,65.0
+chevrolet,Chevrolet,bolt_ev,Bolt EV,2023,65.0
+chevrolet,Chevrolet,captiva_ev,Captiva EV,2025,65.0
+chevrolet,Chevrolet,equinox_ev,Equinox EV,2024,80.0
+chevrolet,Chevrolet,equinox_ev,Equinox EV,2025,80.0
+chevrolet,Chevrolet,silverado_ev,Silverado EV,2024,200.0
+chevrolet,Chevrolet,silverado_ev,Silverado EV,2025,200.0
+chevrolet,Chevrolet,spark_euv,Spark EUV,2025,40.0
+citroen,Citroën,e_berlingo,ë-Berlingo,2023,46.0
+citroen,Citroën,e_berlingo,ë-Berlingo,2024,46.0
+citroen,Citroën,e_berlingo,ë-Berlingo,2025,46.0
+citroen,Citroën,e_c3,ë-C3,2024,42.0
+citroen,Citroën,e_c3,ë-C3,2025,34.0
+citroen,Citroën,e_c4,ë-C4,2023,46.0
+citroen,Citroën,e_c4,ë-C4,2024,46.0
+citroen,Citroën,e_c4,ë-C4,2025,46.0
+citroen,Citroën,e_c4_x,ë-C4 X,2023,46.0
+citroen,Citroën,e_c4_x,ë-C4 X,2024,46.0
+citroen,Citroën,e_c4_x,ë-C4 X,2025,46.0
+citroen,Citroën,e_jumpy,ë-Jumpy,2023,46.0
+citroen,Citroën,e_jumpy,ë-Jumpy,2024,46.0
+citroen,Citroën,e_jumpy,ë-Jumpy,2025,46.0
+citroen,Citroën,e_spacetourer,ë-Spacetourer,2023,46.0
+citroen,Citroën,e_spacetourer,ë-Spacetourer,2024,46.0
+citroen,Citroën,e_spacetourer,ë-Spacetourer,2025,46.0
+cupra,Cupra,born,Born,2023,67.5
+cupra,Cupra,born,Born,2024,67.5
+cupra,Cupra,born,Born,2025,67.5
+cupra,Cupra,raval,Raval,2025,55.0
+cupra,Cupra,tavascan,Tavascan,2024,77.0
+cupra,Cupra,tavascan,Tavascan,2025,77.0
+dacia,Dacia,spring,Spring,2023,26.8
+dacia,Dacia,spring,Spring,2024,26.8
+dacia,Dacia,spring,Spring,2025,24.3
+dongfeng,Dongfeng,epi_007,eπ 007,2023,66.0
+dongfeng,Dongfeng,epi_007,eπ 007,2024,66.0
+dongfeng,Dongfeng,epi_007,eπ 007,2025,66.0
+dongfeng,Dongfeng,epi_008,eπ 008,2023,66.0
+dongfeng,Dongfeng,epi_008,eπ 008,2024,66.0
+dongfeng,Dongfeng,epi_008,eπ 008,2025,66.0
+ds_automobiles,DS Automobiles,ds_3_e_tense,DS 3 E-Tense,2023,50.0
+ds_automobiles,DS Automobiles,ds_3_e_tense,DS 3 E-Tense,2024,50.0
+ds_automobiles,DS Automobiles,ds_3_e_tense,DS 3 E-Tense,2025,50.0
+ds_automobiles,DS Automobiles,ds_4_e_tense,DS 4 E-Tense,2023,54.0
+ds_automobiles,DS Automobiles,ds_4_e_tense,DS 4 E-Tense,2024,54.0
+ds_automobiles,DS Automobiles,ds_4_e_tense,DS 4 E-Tense,2025,54.0
+fangchengbao,FangChengBao,bao_5,Bao 5,2023,31.8
+fangchengbao,FangChengBao,bao_5,Bao 5,2024,31.8
+fangchengbao,FangChengBao,bao_5,Bao 5,2025,31.8
+fangchengbao,FangChengBao,tai_3,Tai 3,2025,78.7
+faraday_future,Faraday Future,ff_91,FF 91,2023,130.0
+faraday_future,Faraday Future,ff_91,FF 91,2024,130.0
+faraday_future,Faraday Future,ff_91,FF 91,2025,130.0
+ferrari,Ferrari,296_gtb,296 GTB,2023,6.5
+ferrari,Ferrari,296_gtb,296 GTB,2024,6.5
+ferrari,Ferrari,296_gtb,296 GTB,2025,6.5
+ferrari,Ferrari,sf90_spider,SF90 Spider,2023,7.0
+ferrari,Ferrari,sf90_spider,SF90 Spider,2024,7.0
+ferrari,Ferrari,sf90_spider,SF90 Spider,2025,7.0
+ferrari,Ferrari,sf90_stradale,SF90 Stradale,2023,7.0
+ferrari,Ferrari,sf90_stradale,SF90 Stradale,2024,7.0
+ferrari,Ferrari,sf90_stradale,SF90 Stradale,2025,7.0
+fiat,Fiat,500e,500e,2023,37.3
+fiat,Fiat,500e,500e,2024,37.3
+fiat,Fiat,500e,500e,2025,37.3
+fiat,Fiat,600e,600e,2023,51.0
+fiat,Fiat,600e,600e,2024,51.0
+fiat,Fiat,600e,600e,2025,51.0
+fiat,Fiat,topolino,Topolino,2023,5.4
+fiat,Fiat,topolino,Topolino,2024,5.4
+fiat,Fiat,topolino,Topolino,2025,5.4
+ford,Ford,capri_ev,Capri EV,2024,72.0
+ford,Ford,capri_ev,Capri EV,2025,72.0
+ford,Ford,e_tourneo_courier,E-Tourneo Courier,2025,51.0
+ford,Ford,e_transit,E-Transit,2023,64.0
+ford,Ford,e_transit,E-Transit,2024,64.0
+ford,Ford,e_transit,E-Transit,2025,64.0
+ford,Ford,e_transit_courier,E-Transit Courier,2025,51.0
+ford,Ford,explorer_ev,Explorer EV,2024,75.0
+ford,Ford,explorer_ev,Explorer EV,2025,75.0
+ford,Ford,f_150_lightning,F-150 Lightning,2023,103.8
+ford,Ford,f_150_lightning,F-150 Lightning,2024,103.8
+ford,Ford,f_150_lightning,F-150 Lightning,2025,103.8
+ford,Ford,mustang_mach_e,Mustang Mach-E,2023,79.0
+ford,Ford,mustang_mach_e,Mustang Mach-E,2024,79.0
+ford,Ford,mustang_mach_e,Mustang Mach-E,2025,79.0
+ford,Ford,puma_gen_e,Puma Gen-E,2024,51.0
+ford,Ford,puma_gen_e,Puma Gen-E,2025,51.0
+gac_aion,GAC Aion,aion_es,Aion ES,2024,55.2
+gac_aion,GAC Aion,aion_es,Aion ES,2025,55.2
+gac_aion,GAC Aion,aion_rt,Aion RT,2024,61.6
+gac_aion,GAC Aion,aion_rt,Aion RT,2025,61.6
+gac_aion,GAC Aion,aion_v,Aion V,2023,75.3
+gac_aion,GAC Aion,aion_v,Aion V,2024,75.3
+gac_aion,GAC Aion,aion_v,Aion V,2025,75.2
+gac_aion,GAC Aion,aion_y,Aion Y,2023,63.2
+gac_aion,GAC Aion,aion_y,Aion Y,2024,63.2
+gac_aion,GAC Aion,aion_y,Aion Y,2025,63.2
+gac_aion,GAC Aion,hyper_gt,Hyper GT,2023,75.0
+gac_aion,GAC Aion,hyper_gt,Hyper GT,2024,75.0
+gac_aion,GAC Aion,hyper_gt,Hyper GT,2025,75.0
+gac_aion,GAC Aion,hyptec_hl,Hyptec HL,2025,95.9
+gac_aion,GAC Aion,hyptec_ht,Hyptec HT,2025,81.6
+geely,Geely,ex2,EX2,2025,28.0
+geely,Geely,ex5,EX5,2024,51.0
+geely,Geely,ex5,EX5,2025,51.0
+geely,Geely,galaxy_e8,Galaxy E8,2024,65.0
+geely,Geely,galaxy_e8,Galaxy E8,2025,72.0
+geely,Geely,panda_mini,Panda Mini,2023,12.5
+geely,Geely,panda_mini,Panda Mini,2024,12.5
+geely,Geely,panda_mini,Panda Mini,2025,12.5
+geely,Geely,xingyuan,Xingyuan,2024,33.0
+geely,Geely,xingyuan,Xingyuan,2025,33.0
+genesis,Genesis,electrified_g80,Electrified G80,2023,80.7
+genesis,Genesis,electrified_g80,Electrified G80,2024,80.7
+genesis,Genesis,electrified_g80,Electrified G80,2025,80.7
+genesis,Genesis,gv60,GV60,2023,74.0
+genesis,Genesis,gv60,GV60,2024,74.0
+genesis,Genesis,gv60,GV60,2025,74.0
+genesis,Genesis,gv70_electrified,GV70 Electrified,2024,74.0
+genesis,Genesis,gv70_electrified,GV70 Electrified,2025,74.0
+gwm,GWM,haval_h6_gt,Haval H6 GT,2023,33.0
+gwm,GWM,haval_h6_gt,Haval H6 GT,2024,33.0
+gwm,GWM,haval_h6_gt,Haval H6 GT,2025,33.0
+gwm,GWM,haval_h6_phev19,Haval H6 PHEV19,2025,18.5
+gwm,GWM,haval_h6_phev34,Haval H6 PHEV34,2023,33.0
+gwm,GWM,haval_h6_phev34,Haval H6 PHEV34,2024,33.0
+gwm,GWM,haval_h6_phev34,Haval H6 PHEV34,2025,33.0
+gwm,GWM,ora_03_gt,ORA 03 GT,2023,61.0
+gwm,GWM,ora_03_gt,ORA 03 GT,2024,61.0
+gwm,GWM,ora_03_gt,ORA 03 GT,2025,61.0
+gwm,GWM,ora_03_skin,ORA 03 Skin,2023,47.0
+gwm,GWM,ora_03_skin,ORA 03 Skin,2024,47.0
+gwm,GWM,ora_03_skin,ORA 03 Skin,2025,47.0
+hiphi,HiPhi,hiphi_x,HiPhi X,2023,97.0
+hiphi,HiPhi,hiphi_x,HiPhi X,2024,97.0
+hiphi,HiPhi,hiphi_x,HiPhi X,2025,97.0
+hiphi,HiPhi,hiphi_z,HiPhi Z,2023,120.0
+hiphi,HiPhi,hiphi_z,HiPhi Z,2024,120.0
+hiphi,HiPhi,hiphi_z,HiPhi Z,2025,120.0
+honda,Honda,e_np2,e:NP2,2024,65.0
+honda,Honda,e_np2,e:NP2,2025,65.0
+honda,Honda,e_ns2,e:NS2,2024,65.0
+honda,Honda,e_ns2,e:NS2,2025,65.0
+honda,Honda,prologue,Prologue,2024,81.7
+honda,Honda,prologue,Prologue,2025,81.7
+hongqi,Hongqi,e_hs9,E-HS9,2023,99.0
+hongqi,Hongqi,e_hs9,E-HS9,2024,99.0
+hongqi,Hongqi,e_hs9,E-HS9,2025,99.0
+hongqi,Hongqi,e_qm5,E-QM5,2023,54.0
+hongqi,Hongqi,e_qm5,E-QM5,2024,54.0
+hongqi,Hongqi,e_qm5,E-QM5,2025,54.0
+hyundai,Hyundai,ioniq_5,IONIQ 5,2023,72.6
+hyundai,Hyundai,ioniq_5,IONIQ 5,2024,74.4
+hyundai,Hyundai,ioniq_5,IONIQ 5,2025,74.4
+hyundai,Hyundai,ioniq_6,IONIQ 6,2023,65.1
+hyundai,Hyundai,ioniq_6,IONIQ 6,2024,65.1
+hyundai,Hyundai,ioniq_6,IONIQ 6,2025,65.1
+hyundai,Hyundai,ioniq_9,IONIQ 9,2025,99.5
+hyundai,Hyundai,kona_electric,Kona Electric,2023,47.0
+hyundai,Hyundai,kona_electric,Kona Electric,2024,47.0
+hyundai,Hyundai,kona_electric,Kona Electric,2025,47.0
+im_motors,IM Motors,l7,L7,2023,85.0
+im_motors,IM Motors,l7,L7,2024,85.0
+im_motors,IM Motors,l7,L7,2025,85.0
+im_motors,IM Motors,ls6,LS6,2023,95.0
+im_motors,IM Motors,ls6,LS6,2024,95.0
+im_motors,IM Motors,ls6,LS6,2025,95.0
+im_motors,IM Motors,ls7,LS7,2023,95.0
+im_motors,IM Motors,ls7,LS7,2024,95.0
+im_motors,IM Motors,ls7,LS7,2025,95.0
+jaguar,Jaguar,i_pace,I-PACE,2023,84.7
+jaguar,Jaguar,i_pace,I-PACE,2024,84.7
+karma_automotive,Karma Automotive,gs_6,GS-6,2023,24.0
+karma_automotive,Karma Automotive,gs_6,GS-6,2024,24.0
+karma_automotive,Karma Automotive,gs_6,GS-6,2025,24.0
+karma_automotive,Karma Automotive,revero_gt,Revero GT,2023,24.0
+karma_automotive,Karma Automotive,revero_gt,Revero GT,2024,24.0
+karma_automotive,Karma Automotive,revero_gt,Revero GT,2025,24.0
+land_rover,Land Rover,range_rover_evoque_phev,Range Rover Evoque PHEV,2023,15.0
+land_rover,Land Rover,range_rover_evoque_phev,Range Rover Evoque PHEV,2024,15.0
+land_rover,Land Rover,range_rover_evoque_phev,Range Rover Evoque PHEV,2025,15.0
+land_rover,Land Rover,range_rover_phev,Range Rover PHEV,2023,38.2
+land_rover,Land Rover,range_rover_phev,Range Rover PHEV,2024,38.2
+land_rover,Land Rover,range_rover_phev,Range Rover PHEV,2025,38.2
+land_rover,Land Rover,range_rover_sport_phev,Range Rover Sport PHEV,2023,38.2
+land_rover,Land Rover,range_rover_sport_phev,Range Rover Sport PHEV,2024,38.2
+land_rover,Land Rover,range_rover_sport_phev,Range Rover Sport PHEV,2025,38.2
+land_rover,Land Rover,range_rover_velar_phev,Range Rover Velar PHEV,2023,17.1
+land_rover,Land Rover,range_rover_velar_phev,Range Rover Velar PHEV,2024,17.1
+land_rover,Land Rover,range_rover_velar_phev,Range Rover Velar PHEV,2025,17.1
+leapmotor,Leapmotor,b01,B01,2025,58.7
+leapmotor,Leapmotor,b10,B10,2025,58.7
+leapmotor,Leapmotor,c10,C10,2025,64.0
+leapmotor,Leapmotor,c16,C16,2024,95.0
+leapmotor,Leapmotor,c16,C16,2025,95.0
+leapmotor,Leapmotor,lafa_5,Lafa 5,2025,55.0
+leapmotor,Leapmotor,t03,T03,2023,29.8
+leapmotor,Leapmotor,t03,T03,2024,32.1
+leapmotor,Leapmotor,t03,T03,2025,32.1
+lexus,Lexus,es_350e,ES 350e,2025,66.0
+lexus,Lexus,es_500e,ES 500e,2025,66.0
+lexus,Lexus,rz_450e,RZ 450e,2023,65.1
+lexus,Lexus,rz_450e,RZ 450e,2024,65.1
+lexus,Lexus,rz_450e,RZ 450e,2025,65.1
+lexus,Lexus,ux_300e,UX 300e,2023,50.3
+lexus,Lexus,ux_300e,UX 300e,2024,50.3
+lexus,Lexus,ux_300e,UX 300e,2025,50.3
+lotus,Lotus,eletre,Eletre,2023,100.0
+lotus,Lotus,eletre,Eletre,2024,100.0
+lotus,Lotus,eletre,Eletre,2025,100.0
+lotus,Lotus,emeya,Emeya,2024,102.0
+lotus,Lotus,emeya,Emeya,2025,102.0
+lucid,Lucid,air,Air,2023,92.7
+lucid,Lucid,air,Air,2024,97.5
+lucid,Lucid,air,Air,2025,97.5
+lucid,Lucid,gravity,Gravity,2025,112.0
+m_hero,M-Hero,917,917,2023,135.0
+m_hero,M-Hero,917,917,2024,135.0
+m_hero,M-Hero,917,917,2025,135.0
+maserati,Maserati,gran_cabrio_folgore,GranCabrio Folgore,2025,83.0
+maserati,Maserati,gran_turismo_folgore,GranTurismo Folgore,2023,83.0
+maserati,Maserati,grecale_folgore,Grecale Folgore,2024,96.0
+maserati,Maserati,mc20_folgore,MC20 Folgore,2025,90.0
+mclaren,McLaren,artura,Artura,2023,6.5
+mclaren,McLaren,artura,Artura,2024,6.5
+mclaren,McLaren,artura,Artura,2025,6.5
+mercedes_benz,Mercedes-Benz,cla_ev,CLA EV,2025,82.0
+mercedes_benz,Mercedes-Benz,eqa,EQA,2023,60.0
+mercedes_benz,Mercedes-Benz,eqa,EQA,2024,60.0
+mercedes_benz,Mercedes-Benz,eqa,EQA,2025,60.0
+mercedes_benz,Mercedes-Benz,eqb,EQB,2023,60.0
+mercedes_benz,Mercedes-Benz,eqb,EQB,2024,60.0
+mercedes_benz,Mercedes-Benz,eqb,EQB,2025,60.0
+mercedes_benz,Mercedes-Benz,eqe,EQE,2023,84.0
+mercedes_benz,Mercedes-Benz,eqe,EQE,2024,84.0
+mercedes_benz,Mercedes-Benz,eqe,EQE,2025,84.0
+mercedes_benz,Mercedes-Benz,eqe_suv,EQE SUV,2023,84.0
+mercedes_benz,Mercedes-Benz,eqe_suv,EQE SUV,2024,84.0
+mercedes_benz,Mercedes-Benz,eqe_suv,EQE SUV,2025,84.0
+mercedes_benz,Mercedes-Benz,eqs,EQS,2023,100.0
+mercedes_benz,Mercedes-Benz,eqs,EQS,2024,100.0
+mercedes_benz,Mercedes-Benz,eqs,EQS,2025,110.0
+mercedes_benz,Mercedes-Benz,eqs_suv,EQS SUV,2023,100.0
+mercedes_benz,Mercedes-Benz,eqs_suv,EQS SUV,2024,100.0
+mercedes_benz,Mercedes-Benz,eqs_suv,EQS SUV,2025,110.0
+mercedes_benz,Mercedes-Benz,eqv,EQV,2023,70.0
+mercedes_benz,Mercedes-Benz,eqv,EQV,2024,70.0
+mercedes_benz,Mercedes-Benz,eqv,EQV,2025,70.0
+mercedes_benz,Mercedes-Benz,g_580_eq,G 580 EQ,2025,108.0
+mg,MG Motor,cyberster,Cyberster,2025,73.0
+mg,MG Motor,mg4,MG4,2023,56.2
+mg,MG Motor,mg4,MG4,2024,56.2
+mg,MG Motor,mg4,MG4,2025,56.2
+mg,MG Motor,s5,S5,2025,64.0
+mini,Mini,cooper_se,Cooper SE,2023,28.9
+mini,Mini,cooper_se,Cooper SE,2024,51.0
+mini,Mini,cooper_se,Cooper SE,2025,51.0
+mini,Mini,countryman,Countryman,2024,64.7
+mini,Mini,countryman,Countryman,2025,64.7
+mitsubishi,Mitsubishi,eclipse_cross_ev,Eclipse Cross EV,2025,87.0
+mitsubishi,Mitsubishi,minicab_miev,Minicab-MiEV,2023,12.3
+nammi,Nammi,01,01,2023,34.8
+nammi,Nammi,01,01,2024,34.8
+nammi,Nammi,01,01,2025,34.8
+nammi,Nammi,06,06,2023,45.8
+nammi,Nammi,06,06,2024,45.8
+nammi,Nammi,06,06,2025,45.8
+nio,NIO,ec6,EC6,2023,101.0
+nio,NIO,ec6,EC6,2024,101.0
+nio,NIO,ec6,EC6,2025,101.0
+nio,NIO,ec7,EC7,2023,101.0
+nio,NIO,ec7,EC7,2024,101.0
+nio,NIO,ec7,EC7,2025,101.0
+nio,NIO,es6,ES6,2023,101.0
+nio,NIO,es6,ES6,2024,101.0
+nio,NIO,es6,ES6,2025,101.0
+nio,NIO,es7,ES7,2023,101.0
+nio,NIO,es7,ES7,2024,101.0
+nio,NIO,es7,ES7,2025,101.0
+nio,NIO,es8,ES8,2023,101.0
+nio,NIO,es8,ES8,2024,101.0
+nio,NIO,es8,ES8,2025,101.0
+nio,NIO,et5,ET5,2023,101.0
+nio,NIO,et5,ET5,2024,101.0
+nio,NIO,et5,ET5,2025,101.0
+nio,NIO,et7,ET7,2023,101.0
+nio,NIO,et7,ET7,2024,101.0
+nio,NIO,et7,ET7,2025,101.0
+nio,NIO,et9,ET9,2025,111.0
+nio,NIO,firefly_ev,Firefly EV,2025,57.0
+nissan,Nissan,ariya,Ariya,2023,75.0
+nissan,Nissan,ariya,Ariya,2024,75.0
+nissan,Nissan,ariya,Ariya,2025,75.0
+nissan,Nissan,ariya_nismo,Ariya Nismo,2025,78.5
+nissan,Nissan,leaf,LEAF,2023,51.0
+nissan,Nissan,leaf,LEAF,2024,51.0
+nissan,Nissan,micra_ev,Micra EV,2025,46.0
+peugeot,Peugeot,e_2008,e-2008,2023,46.0
+peugeot,Peugeot,e_2008,e-2008,2024,50.0
+peugeot,Peugeot,e_2008,e-2008,2025,50.0
+peugeot,Peugeot,e_208,e-208,2023,46.0
+peugeot,Peugeot,e_208,e-208,2024,50.0
+peugeot,Peugeot,e_208,e-208,2025,50.0
+peugeot,Peugeot,e_3008,e-3008,2023,70.0
+peugeot,Peugeot,e_3008,e-3008,2024,83.4
+peugeot,Peugeot,e_3008,e-3008,2025,79.0
+peugeot,Peugeot,e_408,e-408,2024,70.0
+peugeot,Peugeot,e_408,e-408,2025,70.0
+peugeot,Peugeot,e_5008,e-5008,2024,83.4
+peugeot,Peugeot,e_5008,e-5008,2025,79.0
+polestar,Polestar,polestar_2,Polestar 2,2023,73.0
+polestar,Polestar,polestar_2,Polestar 2,2024,73.0
+polestar,Polestar,polestar_2,Polestar 2,2025,73.0
+polestar,Polestar,polestar_3,Polestar 3,2024,107.0
+polestar,Polestar,polestar_3,Polestar 3,2025,107.0
+polestar,Polestar,polestar_4,Polestar 4,2024,100.0
+polestar,Polestar,polestar_4,Polestar 4,2025,100.0
+polestar,Polestar,polestar_5,Polestar 5,2025,100.0
+porsche,Porsche,718_boxster,718 Boxster,2025,75.0
+porsche,Porsche,718_cayman,718 Cayman,2025,75.0
+porsche,Porsche,macan,Macan,2024,95.0
+porsche,Porsche,macan,Macan,2025,95.0
+porsche,Porsche,taycan,Taycan,2023,80.5
+porsche,Porsche,taycan,Taycan,2024,81.2
+porsche,Porsche,taycan,Taycan,2025,81.2
+renault,Renault,4_e_tech,4 E-Tech,2025,44.0
+renault,Renault,5_e_tech,5 E-Tech,2024,46.0
+renault,Renault,5_e_tech,5 E-Tech,2025,46.0
+renault,Renault,kangoo_e_tech,Kangoo E-Tech,2023,43.0
+renault,Renault,kangoo_e_tech,Kangoo E-Tech,2024,43.0
+renault,Renault,kangoo_e_tech,Kangoo E-Tech,2025,43.0
+renault,Renault,megane_e_tech,Megane E-Tech Electric,2023,47.5
+renault,Renault,megane_e_tech,Megane E-Tech Electric,2024,47.5
+renault,Renault,megane_e_tech,Megane E-Tech Electric,2025,47.5
+renault,Renault,scenic_e_tech,Scenic E-Tech,2024,70.5
+renault,Renault,scenic_e_tech,Scenic E-Tech,2025,70.5
+rimac,Rimac,nevera,Nevera,2023,120.0
+rimac,Rimac,nevera,Nevera,2024,120.0
+rimac,Rimac,nevera,Nevera,2025,120.0
+rising_auto,Rising Auto,f7,F7,2023,85.0
+rising_auto,Rising Auto,f7,F7,2024,85.0
+rising_auto,Rising Auto,f7,F7,2025,85.0
+rising_auto,Rising Auto,r7,R7,2023,85.0
+rising_auto,Rising Auto,r7,R7,2024,85.0
+rising_auto,Rising Auto,r7,R7,2025,85.0
+rivian,Rivian,r1s,R1S,2023,150.2
+rivian,Rivian,r1s,R1S,2024,150.2
+rivian,Rivian,r1s,R1S,2025,150.2
+rivian,Rivian,r1t,R1T,2023,150.2
+rivian,Rivian,r1t,R1T,2024,150.2
+rivian,Rivian,r1t,R1T,2025,150.2
+roewe,Roewe,d6,D6,2025,40.0
+roewe,Roewe,d7,D7,2023,60.5
+roewe,Roewe,d7,D7,2024,60.5
+roewe,Roewe,d7,D7,2025,60.5
+rolls_royce,Rolls-Royce,spectre,Spectre,2023,102.0
+rolls_royce,Rolls-Royce,spectre,Spectre,2024,102.0
+rolls_royce,Rolls-Royce,spectre,Spectre,2025,102.0
+skoda,Škoda,elroq,Elroq,2025,77.0
+skoda,Škoda,elroq_rs,Elroq RS,2025,77.0
+skoda,Škoda,enyaq_coupe_iv,Enyaq Coupé iV,2023,77.0
+skoda,Škoda,enyaq_coupe_iv,Enyaq Coupé iV,2024,77.0
+skoda,Škoda,enyaq_coupe_iv,Enyaq Coupé iV,2025,77.0
+skoda,Škoda,enyaq_iv,Enyaq iV,2023,72.2
+skoda,Škoda,enyaq_iv,Enyaq iV,2024,72.2
+skoda,Škoda,enyaq_iv,Enyaq iV,2025,72.2
+smart,Smart,1,#1,2023,62.0
+smart,Smart,1,#1,2024,62.0
+smart,Smart,1,#1,2025,62.0
+smart,Smart,3,#3,2024,62.0
+smart,Smart,3,#3,2025,62.0
+tata,Tata Motors,harrier_ev,Harrier EV,2025,70.0
+tata,Tata Motors,nexon_ev,Nexon EV,2023,30.2
+tata,Tata Motors,nexon_ev,Nexon EV,2024,30.2
+tata,Tata Motors,nexon_ev,Nexon EV,2025,30.2
+tata,Tata Motors,punch_ev,Punch EV,2023,25.0
+tata,Tata Motors,punch_ev,Punch EV,2024,25.0
+tata,Tata Motors,punch_ev,Punch EV,2025,25.0
+tata,Tata Motors,sierra_ev,Sierra EV,2025,60.0
+tata,Tata Motors,tiago_ev,Tiago EV,2023,21.6
+tata,Tata Motors,tiago_ev,Tiago EV,2024,21.6
+tata,Tata Motors,tiago_ev,Tiago EV,2025,21.6
+tata,Tata Motors,tigor_ev,Tigor EV,2023,21.5
+tata,Tata Motors,tigor_ev,Tigor EV,2024,21.5
+tata,Tata Motors,tigor_ev,Tigor EV,2025,21.5
+tesla,Tesla,cybertruck,Cybertruck,2024,122.0
+tesla,Tesla,cybertruck,Cybertruck,2025,122.0
+tesla,Tesla,model_3,Model 3,2024,70.3
+tesla,Tesla,model_3,Model 3,2025,70.3
+tesla,Tesla,model_s,Model S,2025,95.0
+tesla,Tesla,model_x,Model X,2025,95.0
+tesla,Tesla,model_y,Model Y,2024,77.7
+tesla,Tesla,model_y,Model Y,2025,77.7
+toyota,Toyota,bz3,bZ3,2023,65.0
+toyota,Toyota,bz3,bZ3,2024,65.0
+toyota,Toyota,bz3,bZ3,2025,65.0
+toyota,Toyota,bz3x,bZ3X,2025,58.6
+toyota,Toyota,bz4x,bZ4X,2023,71.4
+toyota,Toyota,bz4x,bZ4X,2024,71.4
+toyota,Toyota,bz4x,bZ4X,2025,71.4
+toyota,Toyota,bz5,bZ5,2025,73.0
+toyota,Toyota,bz7,bZ7,2025,78.0
+toyota,Toyota,c_hr_plus,C-HR+,2025,70.0
+toyota,Toyota,urban_cruiser,Urban Cruiser,2025,54.0
+vinfast,VinFast,ec_van,EC Van,2025,17.0
+vinfast,VinFast,vf_3,VF 3,2023,18.6
+vinfast,VinFast,vf_3,VF 3,2024,18.6
+vinfast,VinFast,vf_3,VF 3,2025,18.6
+vinfast,VinFast,vf_5,VF 5,2023,40.0
+vinfast,VinFast,vf_5,VF 5,2024,40.0
+vinfast,VinFast,vf_5,VF 5,2025,40.0
+vinfast,VinFast,vf_6,VF 6,2024,59.6
+vinfast,VinFast,vf_6,VF 6,2025,59.6
+vinfast,VinFast,vf_7,VF 7,2024,75.3
+vinfast,VinFast,vf_7,VF 7,2025,75.3
+vinfast,VinFast,vf_8,VF 8,2023,82.0
+vinfast,VinFast,vf_8,VF 8,2024,82.0
+vinfast,VinFast,vf_8,VF 8,2025,82.0
+vinfast,VinFast,vf_9,VF 9,2023,92.0
+vinfast,VinFast,vf_9,VF 9,2024,92.0
+vinfast,VinFast,vf_9,VF 9,2025,92.0
+vinfast,VinFast,vf_e34,VF e34,2023,44.5
+vinfast,VinFast,vf_e34,VF e34,2024,44.5
+vinfast,VinFast,vf_e34,VF e34,2025,44.5
+volkswagen,Volkswagen,id_3,ID.3,2023,67.5
+volkswagen,Volkswagen,id_3,ID.3,2024,70.7
+volkswagen,Volkswagen,id_3,ID.3,2025,70.7
+volkswagen,Volkswagen,id_4,ID.4,2023,77.0
+volkswagen,Volkswagen,id_4,ID.4,2024,77.0
+volkswagen,Volkswagen,id_4,ID.4,2025,77.0
+volkswagen,Volkswagen,id_5,ID.5,2023,77.0
+volkswagen,Volkswagen,id_5,ID.5,2024,77.0
+volkswagen,Volkswagen,id_5,ID.5,2025,77.0
+volkswagen,Volkswagen,id_7,ID.7,2024,86.0
+volkswagen,Volkswagen,id_7,ID.7,2025,86.0
+volkswagen,Volkswagen,id_buzz,ID. Buzz,2023,77.0
+volkswagen,Volkswagen,id_buzz,ID. Buzz,2024,77.0
+volkswagen,Volkswagen,id_buzz,ID. Buzz,2025,77.0
+volvo,Volvo,ec40,EC40,2023,69.0
+volvo,Volvo,ec40,EC40,2024,69.0
+volvo,Volvo,ec40,EC40,2025,69.0
+volvo,Volvo,ex30,EX30,2023,61.8
+volvo,Volvo,ex30,EX30,2024,61.8
+volvo,Volvo,ex30,EX30,2025,61.8
+volvo,Volvo,ex40,EX40,2023,69.0
+volvo,Volvo,ex40,EX40,2024,69.0
+volvo,Volvo,ex40,EX40,2025,69.0
+volvo,Volvo,ex90,EX90,2024,107.0
+volvo,Volvo,ex90,EX90,2025,107.0
+voyah,Voyah,courage,Courage,2023,75.0
+voyah,Voyah,courage,Courage,2024,75.0
+voyah,Voyah,courage,Courage,2025,75.0
+voyah,Voyah,dream,Dream,2023,102.0
+voyah,Voyah,dream,Dream,2024,102.0
+voyah,Voyah,dream,Dream,2025,102.0
+voyah,Voyah,free,Free,2023,100.0
+voyah,Voyah,free,Free,2024,100.0
+voyah,Voyah,free,Free,2025,100.0
+xpeng,XPeng,g6,G6,2023,80.4
+xpeng,XPeng,g6,G6,2024,80.4
+xpeng,XPeng,g6,G6,2025,80.4
+xpeng,XPeng,g7,G7,2025,74.6
+xpeng,XPeng,mona_m03,Mona M03,2024,57.0
+xpeng,XPeng,mona_m03,Mona M03,2025,57.0
+xpeng,XPeng,p7_gen2,P7 (2nd Generation),2025,83.6
+xpeng,XPeng,p7_plus,P7+,2024,68.5
+xpeng,XPeng,p7_plus,P7+,2025,70.6
+xpeng,XPeng,x9,X9,2024,95.8
+xpeng,XPeng,x9,X9,2025,95.8
+yangwang,YangWang,u7,U7,2025,135.5
+yangwang,YangWang,u8,U8,2023,49.0
+yangwang,YangWang,u8,U8,2024,49.0
+yangwang,YangWang,u8,U8,2025,49.0
+yangwang,YangWang,u9,U9,2023,80.0
+yangwang,YangWang,u9,U9,2024,80.0
+yangwang,YangWang,u9,U9,2025,80.0
+zeekr,Zeekr,001,001,2023,114.0
+zeekr,Zeekr,001,001,2024,114.0
+zeekr,Zeekr,001,001,2025,114.0
+zeekr,Zeekr,007,007,2023,83.5
+zeekr,Zeekr,007,007,2024,83.5
+zeekr,Zeekr,007,007,2025,83.5
+zeekr,Zeekr,009,009,2024,102.0
+zeekr,Zeekr,009,009,2025,102.0
+zeekr,Zeekr,7x,7X,2024,83.5
+zeekr,Zeekr,7x,7X,2025,83.5
+zeekr,Zeekr,x,X,2023,62.0
+zeekr,Zeekr,x,X,2024,62.0
+zeekr,Zeekr,x,X,2025,62.0

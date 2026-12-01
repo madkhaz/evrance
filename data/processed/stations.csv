@@ -1,0 +1,92 @@
+station_id,belib_id,latitude,longitude,area,postcode,plugs,rated_power_kw_per_plug,power_source,share_out_of_service,status
+S001,FR*V75*EBELI*1*1,48.855667,2.354089,south,75004,3,22.0,default (median of matched),0.0148,in service
+S002,FR*V75*EBELI*2*1,48.878897,2.355064,east,75010,3,22.0,"IRVE registry 2026, same location",0.6225,mostly out of service
+S003,FR*V75*EBELI*3*1,48.876162,2.286403,west,75016,3,22.0,"IRVE registry 2026, same location",0.0039,in service
+S004,FR*V75*EBELI*4*1,48.871465,2.289894,west,75016,3,22.0,"IRVE registry 2026, same location",0.0381,in service
+S005,FR*V75*EBELI*5*1,48.865501,2.315463,north,75008,3,4.0,"IRVE registry 2026, same location",0.0383,in service
+S006,FR*V75*EBELI*6*1,48.882794,2.382705,east,75019,3,4.0,"IRVE registry 2026, same location",0.2221,in service
+S007,FR*V75*EBELI*7*1,48.853445,2.38688,east,75011,3,22.0,default (median of matched),1.0,never in service
+S008,FR*V75*EBELI*8*1,48.884721,2.369961,east,75019,3,22.0,"IRVE registry 2026, same location",0.1414,in service
+S009,FR*V75*EBELI*9*1,48.878965,2.293606,north,75017,3,4.0,"IRVE registry 2026, same location",0.2705,in service
+S010,FR*V75*EBELI*10*1,48.86424,2.397724,east,75020,3,22.0,"IRVE registry 2026, same location",0.0573,in service
+S011,FR*V75*EBELI*11*1,48.861016,2.28308,west,75016,3,4.0,"IRVE registry 2026, same location",0.2617,in service
+S012,FR*V75*EBELI*12*1,48.824388,2.336857,south,75014,3,22.0,"IRVE registry 2026, same location",0.5992,mostly out of service
+S013,FR*V75*EBELI*13*1,48.88264,2.335728,north,75009,3,4.0,"IRVE registry 2026, same location",0.0214,in service
+S014,FR*V75*EBELI*14*1,48.840977,2.317465,west,75015,3,22.0,default (median of matched),0.758,mostly out of service
+S015,FR*V75*EBELI*15*1,48.846295,2.374877,east,75012,3,22.0,"IRVE registry 2026, same location",0.1266,in service
+S016,FR*V75*EBELI*16*1,48.889731,2.33891,north,75018,3,22.0,"IRVE registry 2026, same location",0.0092,in service
+S017,FR*V75*EBELI*17*1,48.845265,2.411238,east,75012,3,22.0,"IRVE registry 2026, same location",0.0071,in service
+S018,FR*V75*EBELI*18*1,48.846761,2.268339,west,75016,3,4.0,"IRVE registry 2026, same location",0.0412,in service
+S019,FR*V75*EBELI*19*1,48.877409,2.392178,east,75019,3,22.0,default (median of matched),0.0,in service
+S020,FR*V75*EBELI*20*1,48.882718,2.319768,north,75017,3,22.0,"IRVE registry 2026, same location",0.1792,in service
+S021,FR*V75*EBELI*21*1,48.826039,2.358146,south,75013,3,4.0,"IRVE registry 2026, same location",0.6058,mostly out of service
+S022,FR*V75*EBELI*22*1,48.841529,2.298576,west,75015,3,22.0,default (median of matched),1.0,never in service
+S023,FR*V75*EBELI*23*1,48.865358,2.377939,east,75011,3,4.0,"IRVE registry 2026, same location",0.0217,in service
+S024,FR*V75*EBELI*24*1,48.841742,2.375639,east,75012,3,22.0,default (median of matched),0.0335,in service
+S025,FR*V75*EBELI*25*1,48.89311,2.34066,north,75018,3,22.0,"IRVE registry 2026, same location",0.877,mostly out of service
+S026,FR*V75*EBELI*26*1,48.865311,2.343436,north,75001,3,4.0,"IRVE registry 2026, same location",0.5084,mostly out of service
+S027,FR*V75*EBELI*27*1,48.86003,2.34046,north,75001,3,22.0,"IRVE registry 2026, same location",0.1361,in service
+S028,FR*V75*EBELI*28*1,48.864719,2.359043,north,75003,3,4.0,"IRVE registry 2026, same location",0.0,in service
+S029,FR*V75*EBELI*29*1,48.854057,2.34556,south,75004,3,4.0,"IRVE registry 2026, same location",0.0434,in service
+S030,FR*V75*EBELI*30*1,48.845715,2.345032,south,75005,3,4.0,"IRVE registry 2026, same location",0.0236,in service
+S031,FR*V75*EBELI*31*1,48.85104,2.345493,south,75005,3,22.0,default (median of matched),0.5374,mostly out of service
+S032,FR*V75*EBELI*32*1,48.84477,2.35242,south,75005,3,22.0,"IRVE registry 2026, same location",0.3071,in service
+S033,FR*V75*EBELI*33*1,48.852459,2.341483,south,75006,3,22.0,"IRVE registry 2026, same location",0.0,in service
+S034,FR*V75*EBELI*34*1,48.852125,2.331346,south,75006,3,4.0,"IRVE registry 2026, same location",0.0115,in service
+S035,FR*V75*EBELI*35*1,48.849911,2.307126,west,75007,3,22.0,default (median of matched),0.0055,in service
+S036,FR*V75*EBELI*36*1,48.857552,2.30437,west,75007,3,22.0,"IRVE registry 2026, same location",0.0059,in service
+S037,FR*V75*EBELI*37*1,48.857124,2.327753,west,75007,3,4.0,"IRVE registry 2026, same location",0.0518,in service
+S038,FR*V75*EBELI*38*1,48.847931,2.309952,west,75007,3,22.0,"IRVE registry 2026, same location",0.1012,in service
+S039,FR*V75*EBELI*39*1,48.852665,2.31368,west,75007,3,4.0,"IRVE registry 2026, same location",0.0325,in service
+S040,FR*V75*EBELI*41*1,48.86937,2.303269,north,75008,3,4.0,"IRVE registry 2026, same location",0.5269,mostly out of service
+S041,FR*V75*EBELI*42*1,48.875854,2.309542,north,75008,3,22.0,"IRVE registry 2026, same location",0.1424,in service
+S042,FR*V75*EBELI*45*1,48.858952,2.379874,east,75011,3,22.0,"IRVE registry 2026, same location",0.085,in service
+S043,FR*V75*EBELI*46*1,48.847485,2.401736,east,75012,3,22.0,default (median of matched),0.008,in service
+S044,FR*V75*EBELI*47*1,48.820007,2.365661,south,75013,3,22.0,default (median of matched),1.0,never in service
+S045,FR*V75*EBELI*48*1,48.832893,2.363025,south,75013,3,22.0,"IRVE registry 2026, same location",0.0062,in service
+S046,FR*V75*EBELI*49*1,48.831448,2.320052,south,75014,3,22.0,"IRVE registry 2026, same location",0.1807,in service
+S047,FR*V75*EBELI*50*1,48.83086,2.325895,south,75014,3,22.0,"IRVE registry 2026, same location",0.0155,in service
+S048,FR*V75*EBELI*51*1,48.841198,2.323891,south,75014,3,22.0,"IRVE registry 2026, same location",0.0071,in service
+S049,FR*V75*EBELI*52*1,48.86154,2.31159,west,75007,3,22.0,default (median of matched),0.0133,in service
+S050,FR*V75*EBELI*53*1,48.835709,2.286912,west,75015,3,22.0,"IRVE registry 2026, same location",0.1015,in service
+S051,FR*V75*EBELI*56*1,48.828454,2.300643,west,75015,3,4.0,"IRVE registry 2026, same location",0.0609,in service
+S052,FR*V75*EBELI*57*1,48.885689,2.297463,north,75017,3,22.0,"IRVE registry 2026, same location",0.4285,in service
+S053,FR*V75*EBELI*58*1,48.879654,2.302442,north,75017,3,4.0,"IRVE registry 2026, same location",1.0,never in service
+S054,FR*V75*EBELI*59*1,48.883282,2.286938,north,75017,3,22.0,"IRVE registry 2026, same location",0.6396,mostly out of service
+S055,FR*V75*EBELI*60*1,48.874134,2.405196,east,75020,3,4.0,"IRVE registry 2026, same location",0.0065,in service
+S056,FR*V75*EBELI*62*1,48.880698,2.321369,north,75008,3,4.0,"IRVE registry 2026, same location",1.0,never in service
+S057,FR*V75*EBELI*63*1,48.870628,2.33321,north,75002,3,4.0,"IRVE registry 2026, same location",0.0126,in service
+S058,FR*V75*EBELI*64*1,48.865788,2.342244,north,75002,3,22.0,"IRVE registry 2026, same location",0.1795,in service
+S059,FR*V75*EBELI*65*1,48.84824,2.339865,south,75006,3,22.0,"IRVE registry 2026, same location",0.7398,mostly out of service
+S060,FR*V75*EBELI*66*1,48.851025,2.326367,west,75007,3,22.0,"IRVE registry 2026, same location",0.5889,mostly out of service
+S061,FR*V75*EBELI*67*1,48.878799,2.368851,east,75010,3,22.0,default (median of matched),0.0467,in service
+S062,FR*V75*EBELI*68*1,48.875465,2.360103,east,75010,3,4.0,"IRVE registry 2026, same location",0.3364,in service
+S063,FR*V75*EBELI*69*1,48.847446,2.38804,east,75012,3,4.0,"IRVE registry 2026, same location",0.1644,in service
+S064,FR*V75*EBELI*70*1,48.834084,2.405248,east,75012,3,4.0,"IRVE registry 2026, same location",0.0392,in service
+S065,FR*V75*EBELI*71*1,48.826504,2.343366,south,75013,3,4.0,"IRVE registry 2026, same location",0.008,in service
+S066,FR*V75*EBELI*72*1,48.82085,2.343626,south,75013,3,22.0,"IRVE registry 2026, same location",0.2572,in service
+S067,FR*V75*EBELI*74*1,48.834705,2.305529,west,75015,3,4.0,"IRVE registry 2026, same location",0.2528,in service
+S068,FR*V75*EBELI*75*1,48.846214,2.279884,west,75015,3,22.0,"IRVE registry 2026, same location",0.0973,in service
+S069,FR*V75*EBELI*76*1,48.863602,2.27153,west,75016,3,22.0,"IRVE registry 2026, same location",0.0088,in service
+S070,FR*V75*EBELI*77*1,48.837055,2.259932,west,75016,3,22.0,"IRVE registry 2026, same location",0.5216,mostly out of service
+S071,FR*V75*EBELI*78*1,48.846653,2.258213,west,75016,3,22.0,"IRVE registry 2026, same location",0.1062,in service
+S072,FR*V75*EBELI*79*1,48.881168,2.313751,north,75017,3,22.0,"IRVE registry 2026, same location",0.2024,in service
+S073,FR*V75*EBELI*80*1,48.897671,2.352758,north,75018,3,22.0,"IRVE registry 2026, same location",0.0241,in service
+S074,FR*V75*EBELI*81*1,48.891102,2.327102,north,75018,3,22.0,"IRVE registry 2026, same location",0.0036,in service
+S075,FR*V75*EBELI*82*1,48.889011,2.371768,east,75019,3,4.0,"IRVE registry 2026, same location",0.3657,in service
+S076,FR*V75*EBELI*83*1,48.880421,2.398476,east,75019,3,7.0,"IRVE registry 2026, same location",0.1742,in service
+S077,FR*V75*EBELI*84*1,48.863766,2.41177,east,75020,3,4.0,"IRVE registry 2026, same location",0.0417,in service
+S078,FR*V75*EBELI*85*1,48.872192,2.377671,east,75020,3,22.0,default (median of matched),1.0,never in service
+S079,FR*V75*EBELI*86*1,48.89061,2.35423,north,75018,3,4.0,"IRVE registry 2026, same location",0.2362,in service
+S080,FR*V75*EBELI*87*1,48.865097,2.36554,north,75003,3,22.0,"IRVE registry 2026, same location",0.0,in service
+S081,FR*V75*EBELI*88*1,48.82312,2.367798,south,75013,3,22.0,"IRVE registry 2026, same location",0.1333,in service
+S082,FR*V75*EBELI*89*1,48.88842,2.388149,east,75019,3,4.0,"IRVE registry 2026, same location",0.3348,in service
+S083,FR*V75*EBELI*91*1,48.857094,2.403802,east,75020,3,22.0,"IRVE registry 2026, same location",0.0236,in service
+S084,FR*V75*EBELI*92*1,48.841663,2.286931,west,75015,3,22.0,"IRVE registry 2026, same location",1.0,never in service
+S085,FR*V75*EBELI*93*1,48.859184,2.273944,west,75116,3,22.0,"IRVE registry 2026, same location",0.1205,in service
+S086,FR*V75*EBELI*94*1,48.833603,2.389173,south,75013,3,4.0,"IRVE registry 2026, same location",0.0703,in service
+S087,FR*V75*EBELI*95*1,48.868511,2.295469,west,75016,3,22.0,"IRVE registry 2026, same location",0.7061,mostly out of service
+S088,FR*V75*EBELI*96*1,48.835499,2.34965,south,75013,3,22.0,"IRVE registry 2026, same location",0.0075,in service
+S089,FR*V75*EBELI*97*1,48.839947,2.397822,east,75012,3,22.0,"IRVE registry 2026, same location",0.0983,in service
+S090,FR*V75*EBELI*98*1,48.84998,2.36192,south,75004,3,22.0,default (median of matched),0.0148,in service
+S091,FR*V75*EBELI*99*1,48.8778,2.39182,east,75019,3,4.0,"IRVE registry 2026, same location",0.0134,in service

@@ -1,0 +1,15 @@
+{
+ "pooled_month3": {
+  "next_hour": {
+   "MAE_kWh": 3.2178483859529234,
+   "R2_plugs": 0.5246481153087972
+  },
+  "day_ahead": {
+   "MAE_kWh": 4.326552552626168,
+   "R2_plugs": 0.15896635385478552
+  }
+ },
+ "stations_trained": 71,
+ "stations_skipped": [],
+ "dry_run": false
+}

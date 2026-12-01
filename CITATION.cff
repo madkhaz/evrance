@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the Belib' dataset (Amara-Ouali et al., 2024)."
+title: "Evrance: EV charging reservations driven by per-station demand forecasts"
+authors:
+  - family-names: Khaznadar
+    given-names: Ahmad
+    affiliation: "City University, Lebanon"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-25"
+keywords:
+  - electric vehicles
+  - charging reservation
+  - demand forecasting
+  - LSTM
+  - attention
+  - OCPP
+  - dynamic pricing
+references:
+  - type: article
+    title: "Forecasting Electric Vehicle Charging Station Occupancy: Smarter Mobility Data Challenge"
+    authors:
+      - family-names: Amara-Ouali
+        given-names: Yvenn
+      - family-names: Goude
+        given-names: Yannig
+      - name: "and others"
+    journal: "Journal of Data-centric Machine Learning Research"
+    year: 2024
+    url: "https://openreview.net/forum?id=0wOwrH5fXQ"

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Local databases and logs
+*.db
+*.sqlite3
+backend.log
+
+# Raw source data (download it, see data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+
+# Training outputs (re-created by the scripts)
+results_station_lstm/
+results_per_station/
+
+# Flutter / Dart
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/build/
+app/.metadata
+app/pubspec.lock
+app/android/
+app/ios/
+app/linux/
+app/macos/
+app/windows/
+app/web/
+app/test/
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

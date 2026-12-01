@@ -1,0 +1,26 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: fyp
+      POSTGRES_PASSWORD: fyp
+      POSTGRES_DB: fyp595
+    ports:
+      - "5432:5432"
+    volumes:
+      - fyp595_pgdata:/var/lib/postgresql/data
+
+  backend:
+    build: .
+    depends_on:
+      - db
+    environment:
+      DATABASE_URL: postgresql+psycopg2://fyp:fyp@db:5432/fyp595
+    ports:
+      - "8000:8000"
+      - "9000:9000"
+
+volumes:
+  fyp595_pgdata:
